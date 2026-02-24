@@ -1,0 +1,221 @@
+/**
+ * Job Notification App — Components
+ * Clean cards, predictable patterns, subtle borders
+ */
+
+@import './tokens.css';
+@import './typography.css';
+@import './motion.css';
+
+/* ─────────────────────────────────────────────────────────────
+   BUTTONS
+   Primary: solid deep red | Secondary: outlined
+   ───────────────────────────────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  padding: var(--space-xs) var(--space-sm);
+  font-family: var(--font-body);
+  font-size: var(--text-size-sm);
+  font-weight: 600;
+  line-height: 1.4;
+  border-radius: var(--radius-base);
+  border: var(--border-width) solid transparent;
+  cursor: pointer;
+  transition: background-color var(--motion-transition),
+    color var(--motion-transition),
+    border-color var(--motion-transition);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+.btn--primary {
+  background: var(--color-primary);
+  color: white;
+}
+
+.btn--primary:hover {
+  background: var(--color-primary-hover);
+}
+
+.btn--secondary {
+  background: transparent;
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.btn--secondary:hover {
+  border-color: var(--color-text-muted);
+  color: var(--color-text);
+}
+
+.btn--sm {
+  padding: 6px var(--space-xs);
+  font-size: var(--text-size-xs);
+}
+
+.btn--lg {
+  padding: var(--space-sm) var(--space-md);
+  font-size: var(--text-size-base);
+}
+
+/* ─────────────────────────────────────────────────────────────
+   STATUS BADGES
+   Not Started | In Progress | Shipped
+   ───────────────────────────────────────────────────────────── */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px var(--space-xs);
+  font-family: var(--font-body);
+  font-size: var(--text-size-xs);
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  border: var(--border-width) solid transparent;
+}
+
+.badge--default {
+  background: var(--color-bg);
+  color: var(--color-text-muted);
+  border-color: var(--color-border);
+}
+
+.badge--progress {
+  background: #F5F0E6;
+  color: var(--color-warning);
+  border-color: rgba(139, 123, 58, 0.3);
+}
+
+.badge--shipped {
+  background: #E8F0E8;
+  color: var(--color-success);
+  border-color: rgba(74, 107, 74, 0.3);
+}
+
+/* ─────────────────────────────────────────────────────────────
+   CARDS
+   Subtle border, no drop shadows
+   ───────────────────────────────────────────────────────────── */
+.card {
+  background: var(--color-bg-elevated);
+  border: var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
+}
+
+.card--compact {
+  padding: var(--space-sm);
+}
+
+/* ─────────────────────────────────────────────────────────────
+   INPUTS
+   Clean borders, clear focus state
+   ───────────────────────────────────────────────────────────── */
+.input {
+  width: 100%;
+  padding: var(--space-xs) var(--space-sm);
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  line-height: var(--line-height-base);
+  color: var(--color-text);
+  background: var(--color-bg-elevated);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-base);
+  transition: border-color var(--motion-transition),
+    box-shadow var(--motion-transition);
+}
+
+.input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-border-focus);
+  box-shadow: 0 0 0 2px rgba(139, 0, 0, 0.12);
+}
+
+.input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   PROMPT BOX (copyable)
+   ───────────────────────────────────────────────────────────── */
+.prompt-box {
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  font-size: var(--text-size-xs);
+  line-height: 1.6;
+  padding: var(--space-sm);
+  background: var(--color-bg);
+  border: var(--border-subtle);
+  border-radius: var(--radius-base);
+  color: var(--color-text);
+  position: relative;
+}
+
+.prompt-box__copy {
+  position: absolute;
+  top: var(--space-xs);
+  right: var(--space-xs);
+}
+
+/* ─────────────────────────────────────────────────────────────
+   STEP EXPLANATION
+   ───────────────────────────────────────────────────────────── */
+.step-explanation {
+  font-family: var(--font-body);
+  font-size: var(--text-size-sm);
+  line-height: var(--line-height-base);
+  color: var(--color-text);
+}
+
+.step-explanation__title {
+  font-weight: 600;
+  margin-bottom: var(--space-xs);
+}
+
+/* ─────────────────────────────────────────────────────────────
+   ERROR & EMPTY STATES
+   Clear messaging, never blame user, guide next action
+   ───────────────────────────────────────────────────────────── */
+.error-state,
+.empty-state {
+  padding: var(--space-lg);
+  text-align: center;
+  background: var(--color-bg-elevated);
+  border: var(--border-subtle);
+  border-radius: var(--radius-lg);
+}
+
+.error-state__title,
+.empty-state__title {
+  font-family: var(--font-heading);
+  font-size: var(--text-size-lg);
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0 0 var(--space-xs);
+}
+
+.error-state__message,
+.empty-state__message {
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  line-height: var(--line-height-base);
+  color: var(--color-text-muted);
+  margin: 0 0 var(--space-md);
+  max-width: var(--text-max-width);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.error-state__action,
+.empty-state__action {
+  margin-top: var(--space-md);
+}

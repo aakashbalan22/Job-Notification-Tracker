@@ -1,0 +1,14 @@
+/**
+ * Job Notification App — Design System
+ * Premium B2C Design System Foundation
+ * 
+ * Philosophy: Calm, intentional, coherent, confident
+ * No gradients. No glassmorphism. No neon. No animation noise.
+ */
+
+@import './tokens.css';
+@import './base.css';
+@import './typography.css';
+@import './motion.css';
+@import './layout.css';
+@import './components.css';

@@ -1,0 +1,60 @@
+/**
+ * Job Notification App — Motion
+ * Porsche-inspired: swift, subtle, purposeful
+ * 
+ * Durations:
+ *   - Short (175ms): Hover, buttons, basic state changes
+ *   - Moderate (400ms): Slide transitions, modals, enter/exit
+ *   - Long (600ms): Notifications, flyouts
+ *   - Very Long (1200ms): Spinners, skeleton loaders
+ * 
+ * No bounce. No parallax. ease-in-out base.
+ */
+
+@import './tokens.css';
+
+/* ─────────────────────────────────────────────────────────────
+   TRANSITION UTILITIES
+   ───────────────────────────────────────────────────────────── */
+.transition-base {
+  transition: all var(--motion-transition);
+}
+
+.transition-colors {
+  transition: color var(--motion-transition),
+    background-color var(--motion-transition),
+    border-color var(--motion-transition);
+}
+
+.transition-opacity {
+  transition: opacity var(--motion-duration-short) var(--motion-easing-base);
+}
+
+.transition-transform {
+  transition: transform var(--motion-duration-short) var(--motion-easing-base);
+}
+
+/* Enter/Exit — elements appear and disappear */
+.transition-enter {
+  transition: opacity var(--motion-duration-moderate) var(--motion-easing-in),
+    transform var(--motion-duration-moderate) var(--motion-easing-in);
+}
+
+.transition-exit {
+  transition: opacity var(--motion-duration-short) var(--motion-easing-out),
+    transform var(--motion-duration-short) var(--motion-easing-out);
+}
+
+/* Show/Hide — opacity only */
+.transition-show-hide {
+  transition: opacity var(--motion-duration-long) var(--motion-easing-base);
+}
+
+/* Expand — height changes */
+.transition-expand {
+  transition: height var(--motion-duration-short) var(--motion-easing-in);
+}
+
+.transition-expand-collapse {
+  transition: height var(--motion-duration-moderate) var(--motion-easing-base);
+}

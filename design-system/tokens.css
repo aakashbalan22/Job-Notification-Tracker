@@ -1,0 +1,98 @@
+/**
+ * Job Notification App — Design Tokens
+ * Premium B2C Design System Foundation
+ * 
+ * Philosophy: Calm, intentional, coherent, confident
+ */
+
+:root {
+  /* ─────────────────────────────────────────────────────────────
+     COLOR SYSTEM — Maximum 4 colors across entire UI
+     ───────────────────────────────────────────────────────────── */
+  --color-bg: #F7F6F3;
+  --color-bg-elevated: #FFFFFF;
+  --color-text: #111111;
+  --color-text-muted: #6B6B6B;
+  --color-accent: #8B0000;
+  --color-accent-hover: #6D0000;
+  --color-success: #4A6B4A;
+  --color-warning: #8B7B3A;
+  --color-border: #E5E3DF;
+  --color-border-focus: #8B0000;
+
+  /* Semantic aliases */
+  --color-primary: var(--color-accent);
+  --color-primary-hover: var(--color-accent-hover);
+
+  /* ─────────────────────────────────────────────────────────────
+     SPACING SYSTEM — Use ONLY these values
+     Scale: 8px, 16px, 24px, 40px, 64px
+     ───────────────────────────────────────────────────────────── */
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 40px;
+  --space-xl: 64px;
+
+  /* ─────────────────────────────────────────────────────────────
+     TYPOGRAPHY
+     ───────────────────────────────────────────────────────────── */
+  --font-heading: 'Lora', 'Georgia', 'Times New Roman', serif;
+  --font-body: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --text-size-xs: 14px;
+  --text-size-sm: 16px;
+  --text-size-base: 17px;
+  --text-size-lg: 18px;
+  --text-size-xl: 24px;
+  --text-size-2xl: 32px;
+  --text-size-3xl: 40px;
+  --text-size-display: 48px;
+
+  --line-height-tight: 1.3;
+  --line-height-base: 1.6;
+  --line-height-relaxed: 1.8;
+
+  --text-max-width: 720px;
+
+  /* Letter spacing for headlines */
+  --letter-spacing-heading: -0.02em;
+  --letter-spacing-body: 0;
+
+  /* ─────────────────────────────────────────────────────────────
+     BORDERS
+     ───────────────────────────────────────────────────────────── */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-base: var(--radius-md);
+
+  --border-width: 1px;
+  --border-subtle: 1px solid var(--color-border);
+
+  /* ─────────────────────────────────────────────────────────────
+     MOTION — Porsche-inspired: swift, subtle, purposeful
+     Aligned with 150–200ms base, ease-in-out
+     ───────────────────────────────────────────────────────────── */
+  --motion-duration-instant: 150ms;
+  --motion-duration-short: 175ms;
+  --motion-duration-moderate: 400ms;
+  --motion-duration-long: 600ms;
+  --motion-duration-very-long: 1200ms;
+
+  /* Primary interaction transition (user-specified) */
+  --motion-transition: 175ms ease-in-out;
+
+  /* Porsche-style easing for enter/exit/show/hide/expand */
+  --motion-easing-base: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --motion-easing-in: cubic-bezier(0.42, 0, 1, 1);
+  --motion-easing-out: cubic-bezier(0, 0, 0.58, 1);
+
+  /* ─────────────────────────────────────────────────────────────
+     LAYOUT
+     ───────────────────────────────────────────────────────────── */
+  --layout-primary-ratio: 70%;
+  --layout-secondary-ratio: 30%;
+  --layout-gap: var(--space-md);
+  --layout-max-width: 1200px;
+}

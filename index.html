@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Notification Tracker</title>
+  <link rel="stylesheet" href="design-system/index.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="app-layout">
+    <header class="top-bar">
+      <a href="#/" class="top-bar__brand">Job Notification Tracker</a>
+
+      <nav class="top-bar__nav" id="nav-panel">
+        <a href="#/dashboard" class="nav-link">Dashboard</a>
+        <a href="#/saved" class="nav-link">Saved</a>
+        <a href="#/digest" class="nav-link">Digest</a>
+        <a href="#/settings" class="nav-link">Settings</a>
+        <a href="#/proof" class="nav-link">Proof</a>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Toggle navigation">
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+      </button>
+    </header>
+
+    <main id="app-body" class="page-content">
+      <!-- Rendered by router.js -->
+    </main>
+
+    <footer class="proof-footer">
+      <ul class="proof-footer__list">
+        <li class="proof-footer__item">UI Built</li>
+        <li class="proof-footer__item">Logic Working</li>
+        <li class="proof-footer__item">Test Passed</li>
+        <li class="proof-footer__item">Deployed</li>
+      </ul>
+    </footer>
+  </div>
+
+  <script src="data/jobs.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/router.js"></script>
+</body>
+</html>

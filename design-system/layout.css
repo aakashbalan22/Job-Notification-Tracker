@@ -1,0 +1,161 @@
+/**
+ * Job Notification App — Global Layout Structure
+ * 
+ * [Top Bar] → [Context Header] → [Primary (70%) + Secondary (30%)] → [Proof Footer]
+ */
+
+@import './tokens.css';
+@import './typography.css';
+
+/* ─────────────────────────────────────────────────────────────
+   BASE LAYOUT
+   ───────────────────────────────────────────────────────────── */
+.app-layout {
+  min-height: 100vh;
+  background: var(--color-bg);
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   TOP BAR
+   Left: App name | Center: Progress | Right: Status badge
+   ───────────────────────────────────────────────────────────── */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-sm) var(--space-lg);
+  background: var(--color-bg-elevated);
+  border-bottom: var(--border-subtle);
+}
+
+.top-bar__brand {
+  font-family: var(--font-heading);
+  font-size: var(--text-size-base);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.top-bar__progress {
+  font-family: var(--font-body);
+  font-size: var(--text-size-sm);
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.top-bar__status {
+  /* Badge styles in components.css */
+}
+
+/* ─────────────────────────────────────────────────────────────
+   CONTEXT HEADER
+   Large serif headline, one-line subtext, clear purpose
+   ───────────────────────────────────────────────────────────── */
+.context-header {
+  padding: var(--space-lg) var(--space-lg) var(--space-md);
+  max-width: var(--layout-max-width);
+  margin: 0 auto;
+  width: 100%;
+}
+
+.context-header__title {
+  font-family: var(--font-heading);
+  font-size: var(--text-size-3xl);
+  font-weight: 600;
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-heading);
+  color: var(--color-text);
+  margin: 0 0 var(--space-xs);
+}
+
+.context-header__subtitle {
+  font-family: var(--font-body);
+  font-size: var(--text-size-base);
+  font-weight: 400;
+  line-height: var(--line-height-base);
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+/* ─────────────────────────────────────────────────────────────
+   MAIN CONTENT AREA
+   Primary (70%) + Secondary (30%)
+   ───────────────────────────────────────────────────────────── */
+.main-content {
+  flex: 1;
+  display: flex;
+  gap: var(--layout-gap);
+  padding: 0 var(--space-lg) var(--space-lg);
+  max-width: var(--layout-max-width);
+  margin: 0 auto;
+  width: 100%;
+}
+
+.primary-workspace {
+  flex: 7;
+  min-width: 0;
+}
+
+.secondary-panel {
+  flex: 3;
+  min-width: 280px;
+}
+
+@media (max-width: 900px) {
+  .main-content {
+    flex-direction: column;
+  }
+
+  .primary-workspace {
+    flex: none;
+  }
+
+  .secondary-panel {
+    flex: none;
+    width: 100%;
+    min-width: 0;
+    order: -1;
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────
+   PROOF FOOTER
+   Checklist: □ UI Built □ Logic Working □ Test Passed □ Deployed
+   ───────────────────────────────────────────────────────────── */
+.proof-footer {
+  padding: var(--space-md) var(--space-lg);
+  background: var(--color-bg-elevated);
+  border-top: var(--border-subtle);
+}
+
+.proof-footer__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: var(--layout-max-width);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.proof-footer__item {
+  font-family: var(--font-body);
+  font-size: var(--text-size-sm);
+  font-weight: 400;
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.proof-footer__item::before {
+  content: '□';
+  font-size: 1.1em;
+}
+
+.proof-footer__item--done::before {
+  content: '☑';
+}
